@@ -1,0 +1,7 @@
+
+Battery_ID,Temperature,Voltage,Capacity,Status
+B1,35,12.5,95,Normal
+B2,40,12.1,90,Normal
+B3,,11.8,85,Warning
+B4,55,10.5,70,Fault
+B5,38,12.3,92,Normal
